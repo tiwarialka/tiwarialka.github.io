@@ -93,3 +93,7 @@ h3 { margin: 0 0 8px; font-size: 1.08rem; line-height: 1.35; }
   .grid { grid-template-columns: 1fr; }
   .footer-wrap { padding: 22px 20px; flex-direction: column; }
 }
+
+/* Personal page details */
+.book-cover { min-height: 150px; }
+.gallery-placeholder { min-height: 210px; display:flex; align-items:center; justify-content:center; background:linear-gradient(135deg,#edf3f2,#f7f8f9); color:var(--muted); border-radius:6px; text-align:center; padding:24px; }
