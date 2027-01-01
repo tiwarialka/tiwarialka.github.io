@@ -41,11 +41,14 @@ section { margin-bottom: 52px; }
 .role { color: var(--soft); font-size: 20px; }
 .page-heading { margin-bottom: 36px; }
 .page-heading p { color: var(--soft); font-size: 20px; line-height: 1.5; }
-.wide { width: 100%; margin-bottom: 44px; }
+.wide { position: relative; margin: 0 0 44px; }
+.wide img { width: 100%; }
+.wide figcaption { position: absolute; left: 12px; bottom: 8px; margin: 0; color: rgba(255, 255, 255, .72); font-size: 13px; text-shadow: 0 1px 3px rgba(0, 0, 0, .55); }
 
 .topics { margin: 0 0 18px; }
 .topics div { display: grid; grid-template-columns: 290px 1fr; gap: 4px 30px; padding: 11px 0; border-top: 1px solid var(--rule); }
 dt { font-weight: 650; }
+.topics.news div { grid-template-columns: 170px 1fr; }
 dd { margin: 0; }
 
 .item { margin-bottom: 24px; max-width: 46em; }
@@ -84,7 +87,7 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
   h2 { font-size: 24px; }
   .intro, .aside-photo { grid-template-columns: 1fr; gap: 20px; }
   .portrait { width: 170px; }
-  .topics div { grid-template-columns: 1fr; }
+  .topics div, .topics.news div { grid-template-columns: 1fr; }
   .two { grid-template-columns: 1fr; }
   .three, .places { grid-template-columns: 1fr 1fr; gap: 0 12px; }
   .three figure:first-child, .places figure:first-child { grid-column: 1 / -1; }
