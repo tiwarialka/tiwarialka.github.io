@@ -30,16 +30,48 @@
 </div>
 <section class="section"><h2>Reading and literature</h2>
 <p>Books have always been one of my favourite ways to explore ideas, people, and places beyond my own experience. I enjoy moving between fiction, science, history, art, and writing about how the world is changing.</p>
-<div class="books"><div><h3>On my reading list</h3><ul>
+<div class="year-tabs" role="tablist" aria-label="Books by year" hidden>
+<button type="button" role="tab" id="tab-2027" aria-controls="books-2027" aria-selected="true">2027</button>
+<button type="button" role="tab" id="tab-2026" aria-controls="books-2026" aria-selected="false" tabindex="-1">2026</button>
+</div>
+<div class="books" id="books-2027" role="tabpanel" aria-labelledby="tab-2027">
+<h3>Currently reading, 2027</h3><ul>
+<li><a href="https://www.goodreads.com/book/show/321594.Dubliners">Dubliners</a>, James Joyce</li>
+<li><a href="https://www.routledge.com/products/9780805849219/">Learning from Data</a>, Arthur M. Glenberg</li>
+<li><a href="https://gutenberg.org/ebooks/66048">The Interpretation of Dreams</a>, Sigmund Freud</li>
+</ul></div>
+<div class="books" id="books-2026" role="tabpanel" aria-labelledby="tab-2026">
+<h3>Read in 2026</h3><ul>
+<li><a href="https://www.goodreads.com/book/show/202468422-there-are-rivers-in-the-sky" target="_blank" rel="noopener">There Are Rivers in the Sky</a>, Elif Shafak</li>
+<li><a href="https://www.goodreads.com/book/show/25489025-the-vegetarian" target="_blank" rel="noopener">The Vegetarian</a>, Han Kang</li>
 <li><a href="https://www.goodreads.com/book/show/45024007-the-singularity-is-nearer" target="_blank" rel="noopener">The Singularity Is Nearer</a>, Ray Kurzweil</li>
 <li><a href="https://www.goodreads.com/book/show/24611874-the-right-kind-of-crazy" target="_blank" rel="noopener">The Right Kind of Crazy</a>, Adam Steltzner</li>
 <li><a href="https://www.goodreads.com/book/show/57693329-the-world-according-to-color" target="_blank" rel="noopener">The World According to Color</a>, James Fox</li>
 <li><a href="https://www.goodreads.com/book/show/384597.Arcadia" target="_blank" rel="noopener">Arcadia</a>, Tom Stoppard</li>
 </ul></div>
-<div><h3>Recently read</h3><ul>
-<li><a href="https://www.goodreads.com/book/show/202468422-there-are-rivers-in-the-sky" target="_blank" rel="noopener">There Are Rivers in the Sky</a>, Elif Shafak</li>
-<li><a href="https://www.goodreads.com/book/show/25489025-the-vegetarian" target="_blank" rel="noopener">The Vegetarian</a>, Han Kang</li>
-</ul></div></div>
+<script>
+// Without JavaScript both years simply show one after the other.
+(function () {
+  var list = document.querySelector('.year-tabs'), tabs = [].slice.call(list.children);
+  function show(tab, focus) {
+    tabs.forEach(function (t) {
+      var on = t === tab;
+      t.setAttribute('aria-selected', on);
+      t.tabIndex = on ? 0 : -1;
+      document.getElementById(t.getAttribute('aria-controls')).hidden = !on;
+    });
+    if (focus) tab.focus();
+  }
+  tabs.forEach(function (t, i) {
+    t.onclick = function () { show(t); };
+    t.onkeydown = function (e) {
+      if (e.key === 'ArrowLeft' || e.key === 'ArrowRight') { e.preventDefault(); show(tabs[1 - i], true); }
+    };
+  });
+  list.hidden = false;
+  show(tabs[0]);
+})();
+</script>
 <p class="inline-links"><a href="https://www.goodreads.com/user/show/54981684-alka-tiwari" target="_blank" rel="noopener">Follow my reading on Goodreads</a></p>
 </section>
 <section class="section"><h2>Hiking and the mountains</h2>
