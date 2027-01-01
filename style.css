@@ -72,6 +72,9 @@ figcaption { margin-top: 6px; color: var(--soft); font-size: 15px; }
 /* column widths give the three pictures the same height */
 .places { grid-template-columns: 1.5fr .8fr .8fr; }
 
+.paper-fig { margin: 14px 0 34px; max-width: 620px; }
+.paper-fig img { width: 100%; }
+
 .actions { display: flex; flex-wrap: wrap; gap: 6px 24px; }
 footer { border-top: 1px solid var(--rule); color: var(--soft); font-size: 16px; }
 footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 30px; padding-top: 20px; padding-bottom: 26px; }
